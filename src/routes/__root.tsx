@@ -11,7 +11,7 @@ interface MyRouterContext {
 
 export const Route = createRootRouteWithContext<MyRouterContext>()({
 	component: () => (
-		<div>
+		<div className="max-w-5xl mx-auto">
 			<Header />
 			<Outlet />
 			<TanStackDevtools
