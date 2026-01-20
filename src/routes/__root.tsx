@@ -3,6 +3,7 @@ import type { QueryClient } from "@tanstack/react-query";
 import { ReactQueryDevtoolsPanel } from "@tanstack/react-query-devtools";
 import { createRootRouteWithContext, Outlet } from "@tanstack/react-router";
 import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools";
+import { Header } from "@/components/header";
 
 interface MyRouterContext {
 	queryClient: QueryClient;
@@ -10,7 +11,8 @@ interface MyRouterContext {
 
 export const Route = createRootRouteWithContext<MyRouterContext>()({
 	component: () => (
-		<>
+		<div>
+			<Header />
 			<Outlet />
 			<TanStackDevtools
 				config={{
@@ -27,6 +29,6 @@ export const Route = createRootRouteWithContext<MyRouterContext>()({
 					},
 				]}
 			/>
-		</>
+		</div>
 	),
 });
