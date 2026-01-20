@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { CHALLENGE_ROUTES } from "@/constants";
 import { cn } from "@/lib/utils";
+import { ThemeToggle } from "./theme-toggle";
 import { buttonVariants } from "./ui/button";
 
 export const Header = () => {
@@ -25,6 +26,7 @@ export const Header = () => {
 						{route.title}
 					</Link>
 				))}
+				<ThemeToggle />
 			</nav>
 		</header>
 	);
